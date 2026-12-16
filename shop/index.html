@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop | Mom mode</title>
+<meta name="description" content="Prompt packs, templates and tools from Mom mode: simple marketing + AI for busy business owners. พรอมต์ เทมเพลต และเครื่องมือการตลาดแบบง่ายๆ">
+<meta property="og:title" content="Shop | Mom mode">
+<meta property="og:description" content="Simple marketing + AI tools for busy business owners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gluten:wght@600;700&family=Vidaloka&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same brand rules as the link page: pastel blue + old burgundy only (no white, cream or yellow).
+   Vidaloka titles, Gluten accents, Prompt body. One phone-width column. */
+:root{--sky:#C3DCEB;--sky2:#e2edf4;--sky3:#8fb7d1;--bur:#3E2A2A;--bur2:#55393a;--bg:#edf3f8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--bur);font:16px/1.55 Prompt,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+a{color:inherit}
+.wrap{max-width:480px;margin:0 auto;padding:18px 16px 40px}
+.serif{font-family:Vidaloka,Georgia,serif;font-weight:400}
+.fun{font-family:Gluten,cursive;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 0}
+.top a{text-decoration:none;font-size:14px;opacity:.8}
+.top img{width:44px;height:auto}
+
+.head{padding:26px 6px 6px}
+.head .kick{font-size:13px;letter-spacing:.25em;opacity:.75;margin:0}
+.head h1{margin:2px 0 0;font-size:64px;line-height:.95;letter-spacing:-.01em}
+.head h1 .fun{display:inline-block;font-size:34px;transform:rotate(-6deg);color:var(--sky3);margin-left:6px}
+.head p{margin:12px 0 0;font-size:16px}
+.head .th{display:block;font-size:14px;font-weight:300;opacity:.8;margin-top:2px}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.filters button{font:500 14px Prompt,sans-serif;color:var(--bur);background:transparent;border:1.5px solid var(--bur);border-radius:999px;padding:7px 14px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--bur);color:var(--sky)}
+
+.grid{display:flex;gap:12px;margin:12px -16px 0;padding:0 16px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.grid::-webkit-scrollbar{display:none}
+.grid>.card{flex:0 0 84%;scroll-snap-align:start;display:flex;flex-direction:column}
+.grid>.card .body{flex:1;display:flex;flex-direction:column}
+.grid>.card .row{margin-top:auto;padding-top:14px}
+.grid>.empty{flex:1}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:12px}
+.dots button{width:8px;height:8px;padding:0;border-radius:99px;border:0;background:var(--sky3);opacity:.6;cursor:pointer;transition:width .2s}
+.dots button[aria-current="true"]{width:22px;background:var(--bur);opacity:1}
+.card{position:relative;display:block;border-radius:24px;overflow:hidden;text-decoration:none;background:var(--sky2);transition:transform .2s}
+a.card:hover{transform:translateY(-2px)}
+.card:focus-visible,.filters button:focus-visible{outline:3px solid var(--bur);outline-offset:3px}
+.card.feat{background:var(--bur);color:var(--sky)}
+.card .art{position:relative;aspect-ratio:16/9;background:var(--sky);display:grid;place-items:center;overflow:hidden}
+.card.feat .art{background:var(--bur2)}
+.card .art img{width:100%;height:100%;object-fit:cover}
+.card .art .word{font-family:Gluten,cursive;font-weight:700;font-size:44px;line-height:1;color:var(--bur);transform:rotate(-4deg);text-align:center;padding:0 16px}
+.card.feat .art .word{color:var(--sky)}
+.card .body{padding:16px 18px 18px}
+.card .type{margin:0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.card h2{margin:4px 0 0;font-family:Vidaloka,Georgia,serif;font-weight:400;font-size:25px;line-height:1.15}
+.card .desc{margin:6px 0 0;font-size:14.5px}
+.card .desc-th{display:block;font-size:13.5px;font-weight:300;opacity:.8;margin-top:2px}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px}
+.card .price{font-family:Gluten,cursive;font-weight:700;font-size:24px;line-height:1}
+.card .go{display:inline-block;padding:10px 16px;border-radius:12px;background:var(--bur);color:var(--sky);font-weight:600;font-size:14.5px}
+.card.feat .go{background:var(--sky);color:var(--bur)}
+.chip{position:absolute;top:14px;right:14px;z-index:1;font-family:Gluten,cursive;font-weight:700;font-size:20px;line-height:1;background:var(--sky);color:var(--bur);border-radius:12px;padding:8px 13px 5px;transform:rotate(6deg);box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.card.feat .chip{background:var(--sky);}
+.card.soon{opacity:.72}
+.card.soon .go{background:transparent;color:inherit;border:1.5px dashed currentColor}
+
+.empty{padding:24px 8px;text-align:center;opacity:.7}
+
+.req{margin-top:24px;padding:22px 20px;border-radius:22px;border:1.5px solid var(--bur)}
+.req h2{margin:0;font-size:22px}
+.req p{margin:4px 0 14px;font-size:14px;opacity:.85}
+.req a{display:inline-block;padding:10px 16px;border-radius:12px;background:var(--bur);color:var(--sky);font-weight:600;font-size:14.5px;text-decoration:none}
+
+.foot{text-align:center;margin-top:32px;font-size:13px;opacity:.8}
+.foot .fun{display:block;font-size:22px;opacity:1}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<div class="top">
+  <a href="/">← withmommode.com</a>
+  <img src="/logo.png" alt="Mom mode">
+</div>
+
+<header class="head">
+  <p class="kick">@WITHMOMMODE</p>
+  <h1 class="serif">The Shop<span class="fun">mom mode</span></h1>
+  <p>Simple marketing + AI tools that save you time.
+    <span class="th">พรอมต์ เทมเพลต และเครื่องมือการตลาดแบบง่ายๆ สำหรับคนทำธุรกิจที่ไม่มีเวลา</span></p>
+</header>
+
+<div class="filters" id="filters" role="group" aria-label="Filter products"></div>
+<section class="grid" id="grid" aria-live="polite" aria-label="Products, swipe to see more"></section>
+<div class="dots" id="dots"></div>
+
+<section class="req">
+  <h2 class="serif">Want something made for you?</h2>
+  <p>บอกได้เลยว่าอยากได้เครื่องมือหรือพรอมต์แบบไหน หรือจ้างทำคอนเทนต์ + กลยุทธ์</p>
+  <a href="mailto:withmommode@gmail.com?subject=Hi%20Reeya%20-%20product%20idea">Email me →</a>
+</section>
+
+<footer class="foot"><span class="fun">Mom mode</span>© <span id="yr">2026</span> Mom mode · withmommode.com</footer>
+</main>
+
+<script>
+{
+/* ===== Edit this list to update the shop =====
+   type:   short label shown on the card and used for the filter buttons
+   price:  "Free", "฿199", "$9" ... (leave "" to hide)
+   url:    your checkout / product link (Gumroad, Payhip, Lemon Squeezy, or a page on this site).
+           Leave "" and the card shows as "Coming soon".
+   image:  optional, e.g. "/shop/img/promo-calendar.jpg". Without one, the card shows the "word" in big playful letters.
+   feature:true makes the card dark burgundy (use for your main product).
+*/
+const PRODUCTS = [
+  {
+    title:"Mommode Promo Calendar 2027",
+    type:"Free tool",
+    price:"Free",
+    chip:"FREE!",
+    word:"2027",
+    desc:"Every sales day of 2027, with AI prompts to plan each promo.",
+    descTh:"ปฏิทินโปรขายของทั้งปี พร้อม prompt ให้ AI ช่วยคิดโปร",
+    url:"https://withmommode.com/promo-calendar2027/",
+    image:"",
+    feature:true
+  },
+  {
+    title:"20-Minute Content Plan",
+    type:"Prompt pack",
+    price:"",
+    word:"20 min",
+    desc:"Plan a week of posts with AI in 20 minutes.",
+    descTh:"วางแผนคอนเทนต์ทั้งสัปดาห์ด้วย AI ใน 20 นาที",
+    url:"",
+    image:""
+  },
+  {
+    title:"Ad Photo Prompts",
+    type:"Prompt pack",
+    price:"",
+    word:"ad pics",
+    desc:"Street-style product photo prompts for your ads.",
+    descTh:"พรอมต์ทำรูปสินค้าสไตล์ street สำหรับโฆษณา",
+    url:"",
+    image:""
+  },
+  {
+    title:"Competitor Study Prompts",
+    type:"Prompt pack",
+    price:"",
+    word:"spy kit",
+    desc:"See what your competitors do well, in minutes.",
+    descTh:"ส่องคู่แข่งแบบเร็วๆ ด้วย AI",
+    url:"",
+    image:""
+  }
+];
+/* ============================================== */
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const grid = document.getElementById('grid');
+const filters = document.getElementById('filters');
+const types = ['All', ...new Set(PRODUCTS.map(p => p.type).filter(Boolean))];
+let current = 'All';
+
+function card(p){
+  const soon = !p.url;
+  const ext = /^https?:/.test(p.url) && !/withmommode\.com/.test(p.url);
+  const tag = soon ? 'div' : 'a';
+  const attrs = soon ? '' : ` href="${esc(p.url)}"${ext ? ' target="_blank" rel="noopener"' : ''}`;
+  const art = p.image
+    ? `<img src="${esc(p.image)}" alt="" loading="lazy">`
+    : `<span class="word">${esc(p.word || p.title)}</span>`;
+  const chip = soon ? '<span class="chip">soon</span>' : (p.chip ? `<span class="chip">${esc(p.chip)}</span>` : '');
+  const cta = soon ? 'Coming soon · เร็วๆ นี้' : (/^free$/i.test(p.price) ? 'Get it free →' : 'Get it →');
+  return `<${tag} class="card${p.feature?' feat':''}${soon?' soon':''}"${attrs}>
+    ${chip}
+    <div class="art">${art}</div>
+    <div class="body">
+      <p class="type">${esc(p.type)}</p>
+      <h2>${esc(p.title)}</h2>
+      <p class="desc">${esc(p.desc)}${p.descTh?`<span class="desc-th">${esc(p.descTh)}</span>`:''}</p>
+      <div class="row">
+        <span class="price">${soon ? '' : esc(p.price)}</span>
+        <span class="go">${cta}</span>
+      </div>
+    </div>
+  </${tag}>`;
+}
+
+function render(){
+  const list = PRODUCTS.filter(p => current === 'All' || p.type === current);
+  grid.innerHTML = list.length ? list.map(card).join('') : '<p class="empty">Nothing here yet · เร็วๆ นี้</p>';
+  filters.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === current));
+  grid.scrollLeft = 0;
+  dots.innerHTML = list.length > 1 ? list.map((_, i) => `<button type="button" aria-label="Product ${i+1}"></button>`).join('') : '';
+  setDot();
+}
+
+const dots = document.getElementById('dots');
+function setDot(){
+  const cards = [...grid.children];
+  if (!cards.length) return;
+  const w = cards[0].offsetWidth + 12;
+  const atEnd = grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4;
+  const i = atEnd ? cards.length - 1 : Math.round(grid.scrollLeft / w);
+  dots.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', j === i));
+}
+grid.addEventListener('scroll', () => requestAnimationFrame(setDot), {passive:true});
+dots.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const i = [...dots.children].indexOf(b);
+  grid.children[i]?.scrollIntoView({behavior:'smooth', block:'nearest', inline:'start'});
+});
+
+if (types.length > 2) {
+  filters.innerHTML = types.map(t => `<button type="button" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+  filters.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { current = b.dataset.t; render(); } });
+} else filters.remove();
+
+render();
+document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
