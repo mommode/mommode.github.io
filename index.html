@@ -32,8 +32,8 @@ a{color:inherit}
 <main class="wrap">
 
 <style>
-.cover{position:relative;aspect-ratio:2/3;border-radius:28px;overflow:hidden;background:#afc9db;color:var(--bur);container-type:inline-size}
-.cover .handle{position:absolute;top:4.5cqw;left:0;right:0;text-align:center;font-size:3.4cqw;letter-spacing:.25em}
+.cover{position:relative;aspect-ratio:1/1.4;border-radius:28px;overflow:hidden;background:#afc9db;color:var(--bur);container-type:inline-size}
+.cover .handle{position:absolute;top:4.5cqw;left:0;right:0;text-align:center;font-size:3.6cqw;letter-spacing:.04em}
 .cover .menu{position:absolute;top:10.5cqw;left:50%;transform:translateX(-50%);display:flex;background:var(--bur);color:var(--sky);border-radius:2.6cqw;font-size:3.6cqw;white-space:nowrap;box-shadow:0 2cqw 5cqw -2cqw rgba(62,42,42,.6)}
 .cover .menu span{padding:2.2cqw 3.6cqw}
 .cover .menu span+span{border-left:1px solid rgba(195,220,235,.35)}
@@ -47,12 +47,12 @@ a{color:inherit}
 .cover .cur::after{content:"";position:absolute;left:50%;width:3.2cqw;height:3.2cqw;border-radius:50%;background:var(--bur);transform:translateX(-50%)}
 .cover .c1{left:1cqw;top:-2cqw;bottom:0}.cover .c1::after{top:-3cqw}
 .cover .c2{right:1cqw;top:0;bottom:-3cqw}.cover .c2::after{bottom:-3cqw}
-.cover img{position:absolute;left:-7cqw;bottom:-37.5cqw;width:108%;height:auto}
+.cover img{position:absolute;left:-7cqw;bottom:-47.5cqw;width:108%;height:auto}
 .cover .clogo{position:absolute;left:auto;right:9cqw;bottom:5cqw;width:13cqw;height:auto;filter:drop-shadow(0 1px 6px rgba(62,42,42,.45))}
 .cover .dot{position:absolute;width:3.4cqw;height:3.4cqw;border-radius:50%;background:var(--bur)}
 </style>
 <section class="cover" aria-label="Reeya, Mom mode">
-  <div class="handle">@WITHMOMMODE</div>
+  <div class="handle">@withmommode</div>
   <div class="menu" aria-hidden="true"><span>Copy</span><span>Marketing</span><span>AI prompts</span><span>Share…</span></div>
   <div class="sel l1"><span class="hl fun">hi, i'm</span></div>
   <h1 class="sel l2 serif"><span class="hl" style="position:relative">Reeya<i class="cur c1"></i><i class="cur c2"></i></span></h1>
@@ -62,9 +62,9 @@ a{color:inherit}
 
 <style>
 .bio{padding:22px 6px 4px}
-.bio p{margin:0 0 8px;font-size:16px}
-.bio .big{font-size:23px;line-height:1.25;margin-bottom:10px}
-.bio .th{display:block;font-size:14px;font-weight:300;opacity:.8;margin-top:4px}
+.bio p{margin:0 0 8px;font-size:16px;line-height:1.6}
+.bio .big{font-size:24px;line-height:1.25;margin-bottom:10px}
+.bio .th{display:block;margin-top:4px}
 </style>
 <section class="bio">
   <p class="big serif">Years in sales &amp; marketing, now a mom who gets how hectic running a business is.</p>
@@ -73,43 +73,40 @@ a{color:inherit}
 </section>
 
 <style>
-.feat{position:relative;display:block;margin:18px 0 14px;padding:22px 20px 20px;border-radius:26px;background:var(--bur);color:var(--sky);text-decoration:none;overflow:hidden;transition:transform .2s}
-.feat:hover{transform:translateY(-2px)}
+.feat{position:relative;display:block;margin:20px 0 30px;padding:26px 24px 24px;border-radius:28px;background:var(--bur);color:var(--sky);text-decoration:none;overflow:hidden;transition:transform .2s}
+.feat:hover,.btn:hover{transform:translateY(-2px)}
 .feat:focus-visible,.btn:focus-visible{outline:3px solid var(--bur);outline-offset:3px}
-.chip{position:absolute;top:18px;right:16px;font-family:Gluten,cursive;font-weight:700;font-size:24px;line-height:1;background:var(--sky);color:var(--bur);border-radius:14px;padding:9px 15px 6px;transform:rotate(6deg);box-shadow:0 4px 0 rgba(0,0,0,.25)}
-.feat .k{font-size:13px;opacity:.85;margin:0}
-.feat h2.thh{margin:8px 0 0;font-family:Prompt,sans-serif;font-weight:600;font-size:40px;line-height:1.15}
-.feat .yr{display:block;font-family:Gluten,cursive;font-weight:700;font-size:54px;line-height:.9;margin:-4px 0 0 46%;transform:rotate(-5deg);color:var(--sky3)}
-.feat p{margin:12px 0 0;font-size:14.5px;max-width:68%}
-.feat .mini{position:absolute;right:14px;bottom:16px;width:96px;transform:rotate(8deg)}
-.feat .go{display:inline-block;margin-top:14px;padding:10px 16px;border-radius:12px;background:var(--sky);color:var(--bur);font-weight:600;font-size:14.5px}
+.chip{position:absolute;top:20px;right:18px;font-family:Gluten,cursive;font-weight:700;font-size:24px;line-height:1;background:var(--sky);color:var(--bur);border-radius:14px;padding:9px 15px 6px;transform:rotate(6deg)}
+.feat .k{font-size:15px;margin:0}
+.feat h2.thh{margin:8px 0 0;font-family:Prompt,sans-serif;font-weight:500;font-size:clamp(34px,10.4vw,42px);line-height:1.2}
+.feat .say{margin:10px 0 0;font-size:16px;line-height:1.55}
+.fan{position:relative;height:136px;margin:22px 0 20px}
+.fan span{position:absolute;left:50%;top:4px;width:100px;height:120px;margin-left:-50px;border-radius:16px;background:var(--sky2);color:var(--bur);display:grid;place-content:center;gap:7px;text-align:center;font-size:14px;line-height:1.3}
+.fan b{font:400 44px/1 Vidaloka,Georgia,serif}
+.fan span:nth-child(1){transform:translateX(-84px) rotate(-9deg) translateY(8px)}
+.fan span:nth-child(2){transform:translateX(84px) rotate(9deg) translateY(8px)}
+.fan span:nth-child(3){background:var(--sky);box-shadow:0 0 0 5px var(--bur)}
+.feat .go{display:grid;place-items:center;min-height:54px;border-radius:999px;background:var(--sky);color:var(--bur);font-weight:500;font-size:17px}
 </style>
 <a class="feat" id="cal" href="https://withmommode.com/promo-calendar2027/">
   <span class="chip">FREE!</span>
   <p class="k">สำหรับคนขายของ</p>
   <h2 class="thh">ปฏิทิน<br>โปรขายของ</h2>
-  <span class="yr">2027</span>
-  <p>รวมทุกวันโปรทั้งปี 2027 พร้อม prompt ให้ AI ช่วยคิดโปร ใช้ได้เลยในมือถือ ไม่ต้องโหลดแอป</p>
-  <span class="go">ใช้ปฏิทินฟรี →</span>
-  <svg class="mini" viewBox="0 0 108 116" aria-hidden="true">
-    <rect x="6" y="14" width="96" height="96" rx="16" fill="#C3DCEB"/>
-    <rect x="6" y="14" width="96" height="30" rx="16" fill="#8fb7d1"/><rect x="6" y="30" width="96" height="14" fill="#8fb7d1"/>
-    <rect x="28" y="6" width="8" height="18" rx="4" fill="#8fb7d1"/><rect x="72" y="6" width="8" height="18" rx="4" fill="#8fb7d1"/>
-    <g fill="#3E2A2A" opacity=".25"><circle cx="24" cy="60" r="5"/><circle cx="42" cy="60" r="5"/><circle cx="60" cy="60" r="5"/><circle cx="78" cy="60" r="5"/><circle cx="24" cy="78" r="5"/><circle cx="42" cy="78" r="5"/><circle cx="78" cy="78" r="5"/><circle cx="24" cy="96" r="5"/><circle cx="60" cy="96" r="5"/><circle cx="78" cy="96" r="5"/></g>
-    <circle cx="60" cy="78" r="10" fill="#3E2A2A"/><circle cx="42" cy="96" r="9" fill="none" stroke="#3E2A2A" stroke-width="2.5"/>
-  </svg>
+  <p class="say">รู้ก่อนทุกวันโปร ตลอดปี 2027 พร้อม prompt ให้ AI ช่วยคิดโปร</p>
+  <div class="fan" aria-hidden="true"><span><b>14</b>ก.พ.</span><span><b>11</b>พ.ย.</span><span><b>9</b>ก.ย.</span></div>
+  <span class="go">เริ่มใช้ฟรี</span>
 </a>
 
 <style>
 .links{display:grid;gap:12px}
-.btn{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:18px;background:transparent;text-decoration:none;border:1.5px solid var(--bur);transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn.dark{}
-.btn .t{flex:1;line-height:1.25}
-.btn .t b{display:block;font-family:Vidaloka,Georgia,serif;font-weight:400;font-size:20px}
-.btn small{display:block;font-size:13px;font-weight:300;opacity:.8;margin-top:2px}
-.btn .ar{font-size:20px;opacity:.6}
-.btn.soon{pointer-events:none;opacity:.6}
+.btn{display:flex;align-items:center;gap:16px;min-height:76px;padding:14px 20px;border-radius:24px;background:var(--sky2);text-decoration:none;transition:transform .2s}
+.btn svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btn .ar{width:20px;height:20px}
+.btn .t{flex:1;line-height:1.3}
+.btn .t b{display:block;font-family:Vidaloka,Georgia,serif;font-weight:400;font-size:21px}
+.btn small{display:block;font-size:14px;line-height:1.5;margin-top:2px;overflow-wrap:anywhere}
+.btn.soon{background:none;border:1.5px dashed var(--sky3)}
+.btn.soon:hover{transform:none}
 </style>
 <nav class="links" id="links" aria-label="Links"></nav>
 
@@ -134,7 +131,7 @@ a{color:inherit}
 </section>
 
 <style>
-.foot{text-align:center;margin-top:32px;font-size:13px;opacity:.8}
+.foot{text-align:center;margin-top:36px;font-size:14px}
 .foot .fun{display:block;font-size:22px;opacity:1}
 </style>
 <footer class="foot"><span class="fun">Mom mode</span>© <span id="yr">2026</span> Mom mode · withmommode.com</footer>
@@ -144,11 +141,17 @@ a{color:inherit}
 {
 /* ===== Edit these to update the page ===== */
 const LINKS = [
-  {title:"Join my free community", sub:"กลุ่มฟรีใน IG: ทิปส์พิเศษ + อัปเดตอัลกอริทึม", url:"", dark:true},
-  {title:"Instagram", sub:"@withmommode · ทิปส์การตลาด + AI prompts ใช้ได้ทันที", url:"https://instagram.com/withmommode"},
-  {title:"TikTok", sub:"@withmommode · คลิปสั้นๆ ทิปส์การตลาด + AI", url:"https://www.tiktok.com/@withmommode"},
-  {title:"Work with me", sub:"", url:"mailto:withmommode@gmail.com?subject=Hi%20Reeya%20-%20working%20together", dark:true}
+  {title:"Instagram", sub:"ทิปส์การตลาด + AI prompts", icon:"ig", url:"https://instagram.com/withmommode"},
+  {title:"TikTok", sub:"คลิปสั้นๆ การตลาด + AI", icon:"tt", url:"https://www.tiktok.com/@withmommode"},
+  {title:"Work with me", sub:"withmommode@gmail.com", icon:"mail", url:"mailto:withmommode@gmail.com?subject=Hi%20Reeya%20-%20working%20together"},
+  {title:"Join my free community", sub:"กลุ่มฟรีใน IG: ทิปส์พิเศษ + อัปเดตอัลกอริทึม", icon:"chat", url:""} /* no url yet = shows "เร็วๆ นี้" */
 ];
+const ICONS = {
+  ig:'<rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.7"/><path d="M16.6 7.4v.01"/>',
+  tt:'<path d="M13 4v11.2a3.6 3.6 0 1 1-3.6-3.600M13 4c.3 2.700 2.200 4.500 5 4.700"/>',
+  mail:'<rect x="3.500" y="5.500" width="17" height="13" rx="3"/><path d="m4.500 7.500 7.500 5.800 7.500-5.800"/>',
+  chat:'<path d="M4.500 5.500h15v11h-8l-4 3.500v-3.500h-3Z"/>'
+};
 /* Paste the Google Sheet web-app URL here to switch on email signup */
 const SIGNUP_URL = "";
 /* ========================================= */
@@ -156,9 +159,10 @@ const SIGNUP_URL = "";
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('links').innerHTML = LINKS.map(l => {
   const soon = !l.url;
-  return `<a class="btn${l.dark?' dark':''}${soon?' soon':''}" href="${soon?'#':esc(l.url)}"${/^https?:/.test(l.url)?' target="_blank" rel="noopener"':''}>
-    <span class="t"><b>${esc(l.title)}</b>${(soon||l.sub)?`<small>${esc(soon?'เร็วๆ นี้':l.sub)}</small>`:''}</span>
-    <span class="ar" aria-hidden="true">→</span></a>`;
+  const inside = `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[l.icon]||''}</svg>
+    <span class="t"><b>${esc(l.title)}</b><small>${esc(soon?'เร็วๆ นี้':l.sub)}</small></span>`;
+  return soon ? `<div class="btn soon">${inside}</div>` : `<a class="btn" href="${esc(l.url)}"${/^https?:/.test(l.url)?' target="_blank" rel="noopener"':''}>${inside}
+    <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>`;
 }).join('');
 document.getElementById('yr').textContent = new Date().getFullYear();
 
